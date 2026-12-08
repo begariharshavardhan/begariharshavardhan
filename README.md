@@ -2,7 +2,7 @@
 <p align="center">Front-End Developer from Hyderabad, Telangana, India</p>
 
 <p align="center">
-  <a href="https://harshavardhanbegari.netlify.app"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://begari1122harsha.netlify.app"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/harshavardhan-begari-425ab3353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:begariharshavardhan17@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email"></a>
 </p>
@@ -31,9 +31,10 @@
 |---|---|---|
 | Drag And Drop Game | Educational web game with drag-and-drop mechanics that builds pattern recognition and memory retention, with real-time feedback. | HTML, CSS, JavaScript |
 | HeartSense AI | Real-time silent heart attack detection from ESP32 wearable sensors using a hybrid CNN-LSTM model, with a GPS-based emergency alert. | ESP32, wearable sensors, CNN-LSTM, GPS |
+| Portfolio Website | Responsive personal portfolio with light and dark modes, an in-page resume viewer with PDF download, and a contact form. | HTML, CSS, JavaScript |
 
 ## Let's connect
 
-- Portfolio: [harshavardhanbegari.netlify.app](https://harshavardhanbegari.netlify.app)
+- Portfolio: [begari1122harsha.netlify.app](https://begari1122harsha.netlify.app)
 - LinkedIn: [linkedin.com/in/harshavardhan-begari-425ab3353](https://www.linkedin.com/in/harshavardhan-begari-425ab3353/)
 - Email: [begariharshavardhan17@gmail.com](mailto:begariharshavardhan17@gmail.com)
